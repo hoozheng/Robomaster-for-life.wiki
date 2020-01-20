@@ -1,7 +1,7 @@
 # 一、安装
 经过一个多小时的努力终于安装完成。
 【图一】
-![图一](https://github.com/hoozheng/Robomaster-for-life/blob/master/pic/WechatIMG16.jpg)
+![图一](https://github.com/hoozheng/Robomaster-for-life/blob/master/pic/WechatIMG16.jpeg)
 【图二】
 ![图二](https://github.com/hoozheng/Robomaster-for-life/blob/master/pic/WechatIMG17.jpeg)
 【图三】
