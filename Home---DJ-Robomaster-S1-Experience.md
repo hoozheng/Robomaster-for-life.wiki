@@ -2,6 +2,7 @@
 经过一个多小时的努力终于安装完成。
 【图一】
 ![图一](https://github.com/hoozheng/Robomaster-for-life/blob/master/pic/WechatIMG16.jpeg)
+### 注意的是安装轮胎的时候红色的点要对准卡槽的口，否则安装不上，忙活了半个小时才发现。
 【图二】
 ![图二](https://github.com/hoozheng/Robomaster-for-life/blob/master/pic/WechatIMG17.jpeg)
 【图三】
